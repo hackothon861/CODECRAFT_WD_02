@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Stopwatch - CODECRAFT</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="app-title">
+                <span class="title-icon">⏱️</span>
+                Professional Stopwatch
+            </h1>
+            <p class="app-subtitle">Precision timing for your activities</p>
+        </header>
+
+        <!-- Main Stopwatch Interface -->
+        <main class="stopwatch-container">
+            <!-- Time Display -->
+            <div class="time-display-container">
+                <div class="time-display" id="timeDisplay">
+                    <span class="minutes">00</span>
+                    <span class="separator">:</span>
+                    <span class="seconds">00</span>
+                    <span class="separator">:</span>
+                    <span class="milliseconds">00</span>
+                </div>
+                <div class="time-labels">
+                    <span class="time-label">MIN</span>
+                    <span class="time-label">SEC</span>
+                    <span class="time-label">MS</span>
+                </div>
+            </div>
+
+            <!-- Control Buttons -->
+            <div class="controls">
+                <button id="startBtn" class="btn btn-start">
+                    <span class="btn-icon">▶️</span>
+                    <span class="btn-text">Start</span>
+                </button>
+                <button id="pauseBtn" class="btn btn-pause" disabled>
+                    <span class="btn-icon">⏸️</span>
+                    <span class="btn-text">Pause</span>
+                </button>
+                <button id="resetBtn" class="btn btn-reset">
+                    <span class="btn-icon">🔄</span>
+                    <span class="btn-text">Reset</span>
+                </button>
+                <button id="lapBtn" class="btn btn-lap" disabled>
+                    <span class="btn-icon">🏁</span>
+                    <span class="btn-text">Lap</span>
+                </button>
+            </div>
+
+            <!-- Statistics Display -->
+            <div class="stats-container">
+                <div class="stat-item">
+                    <div class="stat-value" id="totalLaps">0</div>
+                    <div class="stat-label">Total Laps</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" id="bestLap">--:--:--</div>
+                    <div class="stat-label">Best Lap</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" id="averageLap">--:--:--</div>
+                    <div class="stat-label">Average Lap</div>
+                </div>
+            </div>
+
+            <!-- Lap Times Section -->
+            <div class="lap-times-container">
+                <div class="lap-header">
+                    <h3>
+                        <span class="lap-icon">📊</span>
+                        Lap Times
+                    </h3>
+                    <button id="clearLapsBtn" class="btn-clear" title="Clear all lap times">
+                        <span>🗑️</span>
+                    </button>
+                </div>
+                <div class="lap-times" id="lapTimes">
+                    <div class="no-laps">
+                        <span class="empty-icon">⏱️</span>
+                        <p>No lap times recorded yet</p>
+                        <p class="empty-subtitle">Start the timer and click "Lap" to record times</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Additional Features -->
+        <div class="features-container">
+            <div class="feature-card">
+                <div class="feature-icon">🎯</div>
+                <h4>Precision Timing</h4>
+                <p>Accurate to milliseconds</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📱</div>
+                <h4>Responsive Design</h4>
+                <p>Works on all devices</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h4>High Performance</h4>
+                <p>Smooth animations</p>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2024 CODECRAFT - Task 02: Stopwatch Web Application</p>
+            <div class="footer-links">
+                <a href="#" class="footer-link">About</a>
+                <a href="#" class="footer-link">Help</a>
+                <a href="#" class="footer-link">Contact</a>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Floating Action Menu (Optional) -->
+    <div class="floating-menu" id="floatingMenu">
+        <button class="fab-main" id="fabMain">
+            <span>⚙️</span>
+        </button>
+        <div class="fab-options">
+            <button class="fab-option" id="themeToggle" title="Toggle Theme">
+                <span>🌙</span>
+            </button>
+            <button class="fab-option" id="soundToggle" title="Toggle Sound">
+                <span>🔊</span>
+            </button>
+            <button class="fab-option" id="fullscreenToggle" title="Fullscreen">
+                <span>⛶</span>
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
